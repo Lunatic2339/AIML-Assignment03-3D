@@ -1,0 +1,4 @@
+﻿method,torso_tilt_mean_deg,torso_tilt_max_deg,head_above_hip_%
+none,145,175,0
+hold previous,20,20,100
+linear interpolation (final),15,18,100

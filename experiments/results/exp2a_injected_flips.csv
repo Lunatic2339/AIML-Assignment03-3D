@@ -1,0 +1,10 @@
+﻿method,angle,restore_err_flip_cm,restore_err_partial_cm,restore_err_long_cm,changed_clean_cm
+none,0,22.56,14.87,38.45,0.0
+median,60,5.12,7.16,23.33,0.99
+median,75,5.11,10.5,24.3,0.68
+median,90,5.47,13.55,25.19,0.48
+median,105,7.07,14.75,26.49,0.32
+jump,60,6.02,6.43,20.53,0.59
+jump,75,5.39,8.11,20.88,0.51
+jump,90,5.8,10.39,21.7,0.36
+jump,105,7.03,11.55,22.69,0.23

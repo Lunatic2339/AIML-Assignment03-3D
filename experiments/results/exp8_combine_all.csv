@@ -1,0 +1,36 @@
+﻿variant,video,upside_down_frames,float_mean_cm,float_max_cm,jitter_m/s2,bone_cv_%,below_ground_%,clip_changed_frames_%,range_kept_%
+F (final) = ④-0 → ④ → ① → ②,Shin-chan 3D,91,0.0,0.0,15.21,13.27,0.0,0.0,94.4
+without ④-0 (torso flip),Shin-chan 3D,91,0.0,0.0,15.21,13.27,0.0,0.0,94.4
+without ④ (limb jump),Shin-chan 3D,91,0.0,0.0,15.21,13.27,0.0,0.0,94.4
+without ① (smoothing),Shin-chan 3D,91,0.0,0.0,56.56,12.77,0.0,0.0,100.0
+② → professor floor (clamp),Shin-chan 3D,91,0.0,0.0,15.21,13.29,0.0,2.09,94.4
+"order: ① smoothing first, then ④-0 ④",Shin-chan 3D,91,0.0,0.0,15.21,13.27,0.0,0.0,94.4
+"order: floor first, then ① smoothing",Shin-chan 3D,91,0.24,5.3,14.89,13.27,0.0,0.0,94.4
+F (final) = ④-0 → ④ → ① → ②,Shin-chan real,7,0.0,0.0,14.14,15.28,0.0,0.0,97.7
+without ④-0 (torso flip),Shin-chan real,7,0.0,0.0,14.14,15.28,0.0,0.0,97.7
+without ④ (limb jump),Shin-chan real,7,0.0,0.0,14.72,16.32,0.0,0.0,97.6
+without ① (smoothing),Shin-chan real,8,0.0,0.0,49.82,14.73,0.0,0.0,100.1
+② → professor floor (clamp),Shin-chan real,7,0.0,0.0,14.16,15.29,0.0,0.49,97.7
+"order: ① smoothing first, then ④-0 ④",Shin-chan real,7,0.0,0.0,14.72,16.32,0.0,0.0,97.6
+"order: floor first, then ① smoothing",Shin-chan real,7,0.21,8.0,13.48,15.28,0.0,0.0,97.7
+F (final) = ④-0 → ④ → ① → ②,Chika anime,0,0.0,0.0,14.94,15.79,0.0,0.0,91.8
+without ④-0 (torso flip),Chika anime,8,0.0,0.0,15.06,15.89,0.0,0.0,90.7
+without ④ (limb jump),Chika anime,0,0.0,0.0,15.47,16.88,0.0,0.0,91.7
+without ① (smoothing),Chika anime,0,0.0,0.0,70.72,15.58,0.0,0.0,97.5
+② → professor floor (clamp),Chika anime,0,0.0,0.0,14.99,15.79,0.0,0.34,91.8
+"order: ① smoothing first, then ④-0 ④",Chika anime,0,0.0,0.0,15.91,17.19,0.0,0.0,90.9
+"order: floor first, then ① smoothing",Chika anime,0,0.32,8.0,14.35,15.79,0.0,0.0,91.8
+F (final) = ④-0 → ④ → ① → ②,Juno 3D game,0,0.0,0.0,15.16,14.14,0.0,0.0,91.0
+without ④-0 (torso flip),Juno 3D game,0,0.0,0.0,15.16,14.14,0.0,0.0,91.0
+without ④ (limb jump),Juno 3D game,0,0.0,0.0,15.86,15.02,0.0,0.0,92.2
+without ① (smoothing),Juno 3D game,0,0.0,0.0,66.92,14.34,0.0,0.0,98.5
+② → professor floor (clamp),Juno 3D game,0,0.0,0.0,15.18,14.14,0.0,0.0,91.0
+"order: ① smoothing first, then ④-0 ④",Juno 3D game,0,0.0,0.0,15.86,15.02,0.0,0.0,92.2
+"order: floor first, then ① smoothing",Juno 3D game,0,0.31,7.9,14.43,14.14,0.0,0.0,91.0
+F (final) = ④-0 → ④ → ① → ②,CRAZY real,0,0.0,0.0,9.23,13.12,0.0,0.0,96.2
+without ④-0 (torso flip),CRAZY real,0,0.0,0.0,9.23,13.12,0.0,0.0,96.2
+without ④ (limb jump),CRAZY real,0,0.0,0.0,9.4,13.57,0.0,0.0,96.2
+without ① (smoothing),CRAZY real,0,0.0,0.0,32.07,13.02,0.0,0.0,99.3
+② → professor floor (clamp),CRAZY real,0,0.0,0.0,9.22,13.12,0.0,0.0,96.2
+"order: ① smoothing first, then ④-0 ④",CRAZY real,0,0.0,0.0,9.4,13.57,0.0,0.0,96.2
+"order: floor first, then ① smoothing",CRAZY real,0,0.02,0.9,9.21,13.12,0.0,0.0,96.2

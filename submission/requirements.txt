@@ -1,0 +1,9 @@
+# 과제3 실행에 필요한 패키지 (aiml3 환경에서 확인)
+mediapipe==0.10.21
+pytubefix
+opencv-python
+numpy
+pandas
+tqdm
+viser
+matplotlib

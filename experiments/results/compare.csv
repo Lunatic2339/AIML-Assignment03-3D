@@ -1,0 +1,6 @@
+﻿video,group,fps,total_frames,detected_frames,detect_%,jitter_m/s2,lr_flips,bone_cv_%,low_visibility_%
+Shin-chan 3D,3d,60,863,862,99.9,51.01,0,12.77,3.9
+Shin-chan real,real,30,411,410,99.8,46.85,0,14.91,22.7
+Chika anime,anime,60,1200,1194,99.5,60.35,0,16.91,44.8
+Juno 3D game,3d,60,641,641,100.0,56.44,0,14.77,25.1
+CRAZY real,real,30,324,324,100.0,30.67,0,13.25,13.0

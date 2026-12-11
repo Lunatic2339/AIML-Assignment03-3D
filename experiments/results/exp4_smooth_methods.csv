@@ -1,0 +1,29 @@
+﻿method,param,jitter_vs_raw_%,range_kept_%
+moving_average,±1 frames,40.1,96.9
+moving_average,±2 frames,24.4,94.3
+moving_average,±3 frames,17.5,92.2
+moving_average,±4 frames,13.6,90.4
+moving_average,±6 frames,9.4,87.3
+gaussian,sigma 0.015s,69.9,98.3
+gaussian,sigma 0.025s,42.4,96.9
+gaussian,sigma 0.03s,35.0,96.3
+gaussian,sigma 0.035s,29.6,95.6
+gaussian,sigma 0.04s,25.6,95.1
+gaussian,sigma 0.045s,22.3,94.5
+gaussian,sigma 0.05s,19.8,94.0
+gaussian,sigma 0.07s,13.1,91.9
+gaussian,sigma 0.1s,8.1,89.3
+median,±1 frames,69.6,99.0
+median,±2 frames,56.2,97.1
+median,±3 frames,47.9,95.4
+median,±4 frames,42.6,93.9
+median,±6 frames,34.2,91.4
+adaptive,sigma 0.025/0.05s v_ref 1.0,36.6,96.4
+adaptive,sigma 0.025/0.05s v_ref 2.0,31.3,95.8
+adaptive,sigma 0.025/0.05s v_ref 4.0,25.9,95.0
+adaptive,sigma 0.025/0.07s v_ref 1.0,32.9,95.7
+adaptive,sigma 0.025/0.07s v_ref 2.0,25.4,94.5
+adaptive,sigma 0.025/0.07s v_ref 4.0,19.2,93.3
+adaptive,sigma 0.025/0.1s v_ref 1.0,28.5,94.4
+adaptive,sigma 0.025/0.1s v_ref 2.0,19.8,92.2
+adaptive,sigma 0.025/0.1s v_ref 4.0,13.5,90.7

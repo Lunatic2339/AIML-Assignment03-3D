@@ -1,0 +1,8 @@
+﻿variant,chika_upside_down_frames,float_mean_cm,float_max_cm,jitter_m/s2,bone_cv_%,below_ground_%,clip_changed_frames_%,range_kept_%
+F (final) = ④-0 → ④ → ① → ②,0,0.0,0.0,13.74,14.32,0.0,0.0,94.22
+without ④-0 (torso flip),8,0.0,0.0,13.76,14.34,0.0,0.0,94.0
+without ④ (limb jump),0,0.0,0.0,14.13,15.01,0.0,0.0,94.42
+without ① (smoothing),0,0.0,0.0,55.22,14.09,0.0,0.0,99.08
+② → professor floor (clamp),0,0.0,0.0,13.75,14.33,0.0,0.58,94.22
+"order: ① smoothing first, then ④-0 ④",0,0.0,0.0,14.22,15.07,0.0,0.0,94.26
+"order: floor first, then ① smoothing",0,0.22,8.0,13.27,14.32,0.0,0.0,94.22

@@ -1,0 +1,6 @@
+﻿version,bones_touched_%,jitter_m/s2,range_kept_%,bone_cv_%,shin_spike_5.4s_deg,hand_foot_gap_5.4s_cm
+no ④,0.0,49.01,100.0,14.3,135,9.5
+median 90° / 0.5s,1.66,47.22,99.1,14.0,24,15.4
+median 90° / 0.3s,0.97,47.63,99.2,14.1,24,11.4
+jump 75°,1.13,46.52,99.4,14.0,24,7.8
+jump 75° + vis 0.7 (final),0.95,47.16,99.5,14.1,24,7.8
